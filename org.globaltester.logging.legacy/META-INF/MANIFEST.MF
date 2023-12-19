@@ -24,3 +24,4 @@ Export-Package: org.apache.log4j,
  org.globaltester.logging.legacy.logger,
  org.globaltester.logging.legacy.preferences
 Import-Package: org.osgi.framework;version="1.8.0"
+Automatic-Module-Name: org.globaltester.logging.legacy

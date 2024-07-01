@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: GT Logging Legacy
 Bundle-SymbolicName: org.globaltester.logging.legacy;singleton:=true
-Bundle-Version: 3.9.0.qualifier
+Bundle-Version: 3.10.0.qualifier
 Bundle-Activator: org.globaltester.logging.legacy.Activator
 Bundle-Vendor: secunet Security Networks AG
 Require-Bundle: org.globaltester.base,
@@ -14,7 +14,7 @@ Require-Bundle: org.globaltester.base,
  org.globaltester.logging.fileLogger,
  org.eclipse.core.resources,
  org.eclipse.core.filesystem
-Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy; exclude:="org.globaltester.logging.content"
 Bundle-ClassPath: lib/log4j-1.2.14.jar,
  .
@@ -23,4 +23,5 @@ Export-Package: org.apache.log4j,
  org.globaltester.logging.legacy,
  org.globaltester.logging.legacy.logger,
  org.globaltester.logging.legacy.preferences
-Import-Package: org.osgi.framework;version="1.8.0"
+Import-Package: org.osgi.framework
+Automatic-Module-Name: org.globaltester.logging.legacy
